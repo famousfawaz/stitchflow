@@ -9,7 +9,7 @@ export default function RootLayout() {
         headerShown:true,
         title:"tabs"
       }}
-      />
+      /> 
 
       <Stack.Screen
       name="index"
