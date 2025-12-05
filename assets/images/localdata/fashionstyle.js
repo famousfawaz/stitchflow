@@ -5,17 +5,17 @@ export const eventData = [
     },
 
     {id:"bdwhbdunuejijim",
-    designer:"SEYI VODI",
+    designer:"YOMI CASHUAL",
     imgurl:require("../../../assets/images/y2.jpg")
     },
 
     {id:"hbdunjijidjiim",
-    designer:"SEYI VODI",
+    designer:"JOSHUA DANI",
     imgurl:require("../../../assets/images/y3.jpg")
     },
 
     {id:"ugfbfrybrfyrjijim",
-    designer:"SEYI VODI",
+    designer:"MAKUN WEAR",
     imgurl:require("../../../assets/images/y4.jpg")
     },
 
@@ -25,12 +25,12 @@ export const eventData = [
     },
 
     {id:"ashdbufrgtijrtijim",
-    designer:"SEYI VODI",
+    designer:"FWAZ",
     imgurl:require("../../../assets/images/y6.jpg")
     },
 
     {id:"3ejrtnutuyhjmmmf",
-    designer:"SEYI VODI",
+    designer:"MAX PHILLIPS",
     imgurl:require("../../../assets/images/y7.jpg")
     },
 
@@ -40,32 +40,32 @@ export const eventData = [
     },
 
     {id:"ijdfvugugjigjgitg",
-    designer:"SEYI VODI",
+    designer:"VIC SOW",
     imgurl:require("../../../assets/images/y9.jpg")
     },
 
     {id:"sdbfunhitgjigkmjyoyk",
-    designer:"SEYI VODI",
+    designer:"MIKE OPARA",
     imgurl:require("../../../assets/images/y10.jpg")
     },
 
     {id:"dyfynjnfnjnjvngmim",
-    designer:"SEYI VODI",
+    designer:"JAZZY P",
     imgurl:require("../../../assets/images/y11.jpg")
     },
 
 {id:"dfehuvhnfugtjnikgm",
-    designer:"SEYI VODI",
+    designer:"CLASSIC STYLES",
     imgurl:require("../../../assets/images/y12.jpg")
     },
 
     {id:"nbfvunfjfdnjdfnm",
-    designer:"SEYI VODI",
+    designer:"BRUNO",
     imgurl:require("../../../assets/images/y13.jpg")
     },
 
     {id:"ngutnttkyhmymm",
-    designer:"SEYI VODI",
+    designer:"ELI J",
     imgurl:require("../../../assets/images/y14.jpg")
     },
 

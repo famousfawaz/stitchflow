@@ -4,6 +4,7 @@ import { Link } from "expo-router";
 import { eventData } from "../../assets/images/localdata/fashionstyle";
 import { appStyles } from "../../utilities/mainstyles";
 import AntDesign from '@expo/vector-icons/AntDesign';
+import { useFonts } from "expo-font";
 
 function ImageSeperator(){
     return(
@@ -14,6 +15,17 @@ function ImageSeperator(){
 
 
 export default function Homepage(){
+    const [fontsLoaded] = useFonts({
+        "AvegasRoyale-Bold":require("../../assets/images/fonts/AvegasRoyale-Bold.ttf"),
+        "AvegasRoyale-Regular":require("../../assets/images/fonts/AvegasRoyale-Regular.ttf"),
+        "Paterna":require("../../assets/images/fonts/Paterna.otf"),
+        "ReilycElegantDemo-Regular":require("../../assets/images/fonts/ReilycElegantDemo-Regular.otf"),
+         
+    })
+    if(!fontsLoaded){
+        return null
+    }
+    
     return(
         <SafeAreaProvider>
             <SafeAreaView>
@@ -31,16 +43,19 @@ export default function Homepage(){
                                      source={item.imgurl}
                                      style = {appStyles.flating}
                                     />
-                                    <View>
+                                    <View style={appStyles.iconView}>
+                                        <Text style={appStyles.designerName}> Designer: {item.designer}</Text>
+                                        <View style={appStyles.IconDisplay}>
                                         <TouchableOpacity>
                                         <AntDesign name="heart" size={24} color="black" />
                                         </TouchableOpacity>
                                         <TouchableOpacity>
                                             <AntDesign name="comment" size={24} color="black" />
                                         </TouchableOpacity>
-                                    </View>
+                                        </View>
                                      
-                                 <Text style={appStyles.designerName}> Designer: {item.designer}</Text>
+                                     
+                                    </View>
                             </View>
                         )
                     }}

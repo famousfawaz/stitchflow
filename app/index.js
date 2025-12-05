@@ -17,14 +17,14 @@ export default function index (){
             <Text style={appStyles.introtext}>your fashion partner</Text>
           </View>
             {/* body */}
-            <View>
+            <View style={appStyles.imgView}>
            <Image
            source={require("../assets/images/stitchlg.png")}
            style={myStyles.logo}
            /> game content cant operate with small server
              </View>
-          <View>
-            <Text>When you chose Stitch Flow Fashion, youre choosing ease,comfort and reliability</Text>
+          <View style={myStyles.intro}>
+            <Text style={appStyles.introText2}>When you chose Stitch Flow Fashion, youre choosing ease,comfort and reliability</Text>
           </View>
           {/* bottom */}
           <View style={{paddingHorizontal:30}} >
@@ -41,7 +41,11 @@ export default function index (){
 const myStyles = StyleSheet.create({
   logo:{
     width:screenWidth,
-    height:420
+    height:520
+  },
+  intro:{
+    paddingBottom:30,
+    paddingVertical:10
   }
 })
 

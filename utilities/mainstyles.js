@@ -1,6 +1,6 @@
 import { Dimensions, StyleSheet } from "react-native";
 const screenWidth = Dimensions.get("window")
-
+import { appColors } from "../utilities/apptheme";
 export const appStyles = StyleSheet.create({
 bgstyle:{
     flex:1
@@ -11,22 +11,24 @@ HeaderView:{
 Appname:{
     fontSize:30,
     textAlign:"center",
-    color:"blue"
+    color:appColors.navy,
+    fontweight:"800",
 },
 introtext:{
-    fontSize:15,
-    textAlign:"center"
+    fontSize:13,
+    textAlign:"center",
+    color:appColors.darkblue,
 },
 areaView:{
     display:"flex",
-    gap:25,
+    gap:10,
     backgroundColor:"white"
 },
 getstartedView:{
     display:"flex",
     width:"100%",
     height:50,
-    backgroundColor:"blue",
+    backgroundColor:appColors.navy,
     alignItems:"center",
     justifyContent:"center",
     borderRadius:100
@@ -48,19 +50,42 @@ HeaderView:{
 },
 headerText:{
     fontSize:30,
-    color:"red",
+    color:appColors.navy,
     letterSpacing:4.9,
     textAlign:"center",
-    fontWeight:"900"
+    fontWeight:"900",
+    fontFamily:"ReilycElegantDemo-Regular"
 
 },
 designerName:{
     fontSize:16,
     fontWeight:"bold",
-    color:"red"
+    color:appColors.darkblue
 },
 IconDisplay:{
     display:"flex",
     flexDirection:"row",
+    gap:10
+},
+
+iconView:{
+    display:"flex",
+    flexDirection:"row",
+    justifyContent:"space-between",
+    alignItems:"center"
+
+
+},
+
+imgView:{
+    paddingVertical:2,
+    height:500,
+    width:screenWidth
+},
+introText2:{
+    fontSize:25,
+    textAlign:"center",
+    color:appColors.darkblue,
+    paddingBottom:10
 }
 })
